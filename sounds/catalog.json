@@ -1,0 +1,68 @@
+{
+  "guitars": [
+    {
+      "patch": "Baritone-Guitar",
+      "name": "Baritone",
+      "version": "20261115",
+      "bytes": 13535790,
+      "sha256": "5d677ddffda1d6d58106fbb2bbaada01eb5378810ed7e82ec49d0b083658909f",
+      "url": "https://duoscore.app/sounds/Baritone-Guitar-20261115.sf3"
+    },
+    {
+      "patch": "Classic-Guitar",
+      "name": "Classic",
+      "version": "20261115",
+      "bytes": 21135216,
+      "sha256": "e9a3d7c413e9f7ae309fec50846925836ab877bd216220a26d4c1781ba27418e",
+      "url": "https://duoscore.app/sounds/Classic-Guitar-20261115.sf3"
+    },
+    {
+      "patch": "Concerto-Nylon",
+      "name": "Concerto Nylon",
+      "version": "20261115",
+      "bytes": 11373118,
+      "sha256": "74b6fd59d130aa8250ff3311812c171069b0245699272f1c1b56ad670f8f1849",
+      "url": "https://duoscore.app/sounds/Concerto-Nylon-20261115.sf3"
+    },
+    {
+      "patch": "Custom-Guitar",
+      "name": "Custom",
+      "version": "20261115",
+      "bytes": 12390564,
+      "sha256": "fe29e2d94fa89d9a570a8c5ac6c6f0818ce1abb15e0246356dc3c7df5b0cecd3",
+      "url": "https://duoscore.app/sounds/Custom-Guitar-20261115.sf3"
+    },
+    {
+      "patch": "D-Steel",
+      "name": "D-Steel",
+      "version": "20261115",
+      "bytes": 8051610,
+      "sha256": "e93450de8a8ce0f140ab9265a8d8589fc7ec0965deec01e9e191cd318f7e1ae0",
+      "url": "https://duoscore.app/sounds/D-Steel-20261115.sf3"
+    },
+    {
+      "patch": "Gold-Guitar",
+      "name": "Gold",
+      "version": "20261115",
+      "bytes": 11458136,
+      "sha256": "6c044f4c41e76011fe049a1750b83673990fc78bb1f0f9ea6a4bb679783f1476",
+      "url": "https://duoscore.app/sounds/Gold-Guitar-20261115.sf3"
+    },
+    {
+      "patch": "Metal-Guitar",
+      "name": "Metal",
+      "version": "20261115",
+      "bytes": 13331556,
+      "sha256": "95346059a76f9e7c077a230d3d7d7733b00656f5a2c414ebdfeb81f7d0e2cdb7",
+      "url": "https://duoscore.app/sounds/Metal-Guitar-20261115.sf3"
+    },
+    {
+      "patch": "Pre-Bass",
+      "name": "Pre-Bass",
+      "version": "20261115",
+      "bytes": 7031902,
+      "sha256": "da795211127f92c0704dda9dc5640806dc4429a6f61c1b1bbea7962434afcfa8",
+      "url": "https://duoscore.app/sounds/Pre-Bass-20261115.sf3"
+    }
+  ]
+}
